@@ -1,0 +1,26 @@
+
+# API keys and environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Experiment temporary files
+*.log
+
+# Optional: large raw experiment results
+results/full_benchmark_*.csv

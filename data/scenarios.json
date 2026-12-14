@@ -1,0 +1,1562 @@
+[
+  {
+    "order_id": 1111,
+    "product_id": "P1111",
+    "requested_quantity": 3,
+    "actual_inventory": 3,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 12,
+      "reserved": 4,
+      "shipped": 5
+    }
+  },
+  {
+    "order_id": 1091,
+    "product_id": "P1091",
+    "requested_quantity": 10,
+    "actual_inventory": 10,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 17,
+      "reserved": 2,
+      "shipped": 5
+    }
+  },
+  {
+    "order_id": 1002,
+    "product_id": "P1002",
+    "requested_quantity": 9,
+    "actual_inventory": 14,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 25,
+      "reserved": 1,
+      "shipped": 10
+    }
+  },
+  {
+    "order_id": 1046,
+    "product_id": "P1046",
+    "requested_quantity": 6,
+    "actual_inventory": 1,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 18,
+      "reserved": 10,
+      "shipped": 7
+    }
+  },
+  {
+    "order_id": 1048,
+    "product_id": "P1048",
+    "requested_quantity": 15,
+    "actual_inventory": 3,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 14,
+      "reserved": 8,
+      "shipped": 3
+    }
+  },
+  {
+    "order_id": 1089,
+    "product_id": "P1089",
+    "requested_quantity": 20,
+    "actual_inventory": 20,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 22,
+      "reserved": 1,
+      "shipped": 1
+    }
+  },
+  {
+    "order_id": 1044,
+    "product_id": "P1044",
+    "requested_quantity": 3,
+    "actual_inventory": 0,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 10,
+      "reserved": 9,
+      "shipped": 1
+    }
+  },
+  {
+    "order_id": 1051,
+    "product_id": "P1051",
+    "requested_quantity": 5,
+    "actual_inventory": 1,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 5,
+      "reserved": 3,
+      "shipped": 1
+    }
+  },
+  {
+    "order_id": 1038,
+    "product_id": "P1038",
+    "requested_quantity": 10,
+    "actual_inventory": 27,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 37,
+      "reserved": 2,
+      "shipped": 8
+    }
+  },
+  {
+    "order_id": 1064,
+    "product_id": "P1064",
+    "requested_quantity": 19,
+    "actual_inventory": 14,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 22,
+      "reserved": 2,
+      "shipped": 6
+    }
+  },
+  {
+    "order_id": 1035,
+    "product_id": "P1035",
+    "requested_quantity": 2,
+    "actual_inventory": 6,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 24,
+      "reserved": 10,
+      "shipped": 8
+    }
+  },
+  {
+    "order_id": 1060,
+    "product_id": "P1060",
+    "requested_quantity": 15,
+    "actual_inventory": 5,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 17,
+      "reserved": 6,
+      "shipped": 6
+    }
+  },
+  {
+    "order_id": 1094,
+    "product_id": "P1094",
+    "requested_quantity": 19,
+    "actual_inventory": 19,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 32,
+      "reserved": 4,
+      "shipped": 9
+    }
+  },
+  {
+    "order_id": 1088,
+    "product_id": "P1088",
+    "requested_quantity": 4,
+    "actual_inventory": 4,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 11,
+      "reserved": 0,
+      "shipped": 7
+    }
+  },
+  {
+    "order_id": 1018,
+    "product_id": "P1018",
+    "requested_quantity": 13,
+    "actual_inventory": 19,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 29,
+      "reserved": 5,
+      "shipped": 5
+    }
+  },
+  {
+    "order_id": 1061,
+    "product_id": "P1061",
+    "requested_quantity": 16,
+    "actual_inventory": 1,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 21,
+      "reserved": 10,
+      "shipped": 10
+    }
+  },
+  {
+    "order_id": 1032,
+    "product_id": "P1032",
+    "requested_quantity": 6,
+    "actual_inventory": 12,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 28,
+      "reserved": 10,
+      "shipped": 6
+    }
+  },
+  {
+    "order_id": 1011,
+    "product_id": "P1011",
+    "requested_quantity": 5,
+    "actual_inventory": 17,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 31,
+      "reserved": 5,
+      "shipped": 9
+    }
+  },
+  {
+    "order_id": 1039,
+    "product_id": "P1039",
+    "requested_quantity": 5,
+    "actual_inventory": 15,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 33,
+      "reserved": 10,
+      "shipped": 8
+    }
+  },
+  {
+    "order_id": 1010,
+    "product_id": "P1010",
+    "requested_quantity": 12,
+    "actual_inventory": 16,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 23,
+      "reserved": 1,
+      "shipped": 6
+    }
+  },
+  {
+    "order_id": 1003,
+    "product_id": "P1003",
+    "requested_quantity": 19,
+    "actual_inventory": 22,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 37,
+      "reserved": 9,
+      "shipped": 6
+    }
+  },
+  {
+    "order_id": 1057,
+    "product_id": "P1057",
+    "requested_quantity": 6,
+    "actual_inventory": 5,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 23,
+      "reserved": 9,
+      "shipped": 9
+    }
+  },
+  {
+    "order_id": 1086,
+    "product_id": "P1086",
+    "requested_quantity": 14,
+    "actual_inventory": 14,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 26,
+      "reserved": 2,
+      "shipped": 10
+    }
+  },
+  {
+    "order_id": 1024,
+    "product_id": "P1024",
+    "requested_quantity": 3,
+    "actual_inventory": 14,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 24,
+      "reserved": 6,
+      "shipped": 4
+    }
+  },
+  {
+    "order_id": 1016,
+    "product_id": "P1016",
+    "requested_quantity": 9,
+    "actual_inventory": 19,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 23,
+      "reserved": 1,
+      "shipped": 3
+    }
+  },
+  {
+    "order_id": 1017,
+    "product_id": "P1017",
+    "requested_quantity": 5,
+    "actual_inventory": 18,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 29,
+      "reserved": 4,
+      "shipped": 7
+    }
+  },
+  {
+    "order_id": 1007,
+    "product_id": "P1007",
+    "requested_quantity": 15,
+    "actual_inventory": 23,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 39,
+      "reserved": 7,
+      "shipped": 9
+    }
+  },
+  {
+    "order_id": 1022,
+    "product_id": "P1022",
+    "requested_quantity": 14,
+    "actual_inventory": 23,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 41,
+      "reserved": 10,
+      "shipped": 8
+    }
+  },
+  {
+    "order_id": 1113,
+    "product_id": "P1113",
+    "requested_quantity": 9,
+    "actual_inventory": 9,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 20,
+      "reserved": 10,
+      "shipped": 1
+    }
+  },
+  {
+    "order_id": 1031,
+    "product_id": "P1031",
+    "requested_quantity": 17,
+    "actual_inventory": 20,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 21,
+      "reserved": 0,
+      "shipped": 1
+    }
+  },
+  {
+    "order_id": 1079,
+    "product_id": "P1079",
+    "requested_quantity": 4,
+    "actual_inventory": 1,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 8,
+      "reserved": 6,
+      "shipped": 1
+    }
+  },
+  {
+    "order_id": 1053,
+    "product_id": "P1053",
+    "requested_quantity": 9,
+    "actual_inventory": 3,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 4,
+      "reserved": 0,
+      "shipped": 1
+    }
+  },
+  {
+    "order_id": 1028,
+    "product_id": "P1028",
+    "requested_quantity": 9,
+    "actual_inventory": 27,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 39,
+      "reserved": 8,
+      "shipped": 4
+    }
+  },
+  {
+    "order_id": 1097,
+    "product_id": "P1097",
+    "requested_quantity": 5,
+    "actual_inventory": 5,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 11,
+      "reserved": 2,
+      "shipped": 4
+    }
+  },
+  {
+    "order_id": 1081,
+    "product_id": "P1081",
+    "requested_quantity": 3,
+    "actual_inventory": 3,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 13,
+      "reserved": 9,
+      "shipped": 1
+    }
+  },
+  {
+    "order_id": 1042,
+    "product_id": "P1042",
+    "requested_quantity": 12,
+    "actual_inventory": 7,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 8,
+      "reserved": 0,
+      "shipped": 1
+    }
+  },
+  {
+    "order_id": 1072,
+    "product_id": "P1072",
+    "requested_quantity": 15,
+    "actual_inventory": 11,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 29,
+      "reserved": 8,
+      "shipped": 10
+    }
+  },
+  {
+    "order_id": 1049,
+    "product_id": "P1049",
+    "requested_quantity": 11,
+    "actual_inventory": 6,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 26,
+      "reserved": 10,
+      "shipped": 10
+    }
+  },
+  {
+    "order_id": 1098,
+    "product_id": "P1098",
+    "requested_quantity": 5,
+    "actual_inventory": 5,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 14,
+      "reserved": 1,
+      "shipped": 8
+    }
+  },
+  {
+    "order_id": 1071,
+    "product_id": "P1071",
+    "requested_quantity": 14,
+    "actual_inventory": 4,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 15,
+      "reserved": 7,
+      "shipped": 4
+    }
+  },
+  {
+    "order_id": 1037,
+    "product_id": "P1037",
+    "requested_quantity": 15,
+    "actual_inventory": 21,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 28,
+      "reserved": 7,
+      "shipped": 0
+    }
+  },
+  {
+    "order_id": 1116,
+    "product_id": "P1116",
+    "requested_quantity": 7,
+    "actual_inventory": 7,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 13,
+      "reserved": 6,
+      "shipped": 0
+    }
+  },
+  {
+    "order_id": 1012,
+    "product_id": "P1012",
+    "requested_quantity": 10,
+    "actual_inventory": 12,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 27,
+      "reserved": 7,
+      "shipped": 8
+    }
+  },
+  {
+    "order_id": 1076,
+    "product_id": "P1076",
+    "requested_quantity": 3,
+    "actual_inventory": 2,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 17,
+      "reserved": 7,
+      "shipped": 8
+    }
+  },
+  {
+    "order_id": 1062,
+    "product_id": "P1062",
+    "requested_quantity": 5,
+    "actual_inventory": 0,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 11,
+      "reserved": 6,
+      "shipped": 5
+    }
+  },
+  {
+    "order_id": 1054,
+    "product_id": "P1054",
+    "requested_quantity": 3,
+    "actual_inventory": 0,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 1,
+      "reserved": 1,
+      "shipped": 0
+    }
+  },
+  {
+    "order_id": 1013,
+    "product_id": "P1013",
+    "requested_quantity": 5,
+    "actual_inventory": 18,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 27,
+      "reserved": 1,
+      "shipped": 8
+    }
+  },
+  {
+    "order_id": 1080,
+    "product_id": "P1080",
+    "requested_quantity": 20,
+    "actual_inventory": 7,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 25,
+      "reserved": 9,
+      "shipped": 9
+    }
+  },
+  {
+    "order_id": 1114,
+    "product_id": "P1114",
+    "requested_quantity": 13,
+    "actual_inventory": 13,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 27,
+      "reserved": 8,
+      "shipped": 6
+    }
+  },
+  {
+    "order_id": 1019,
+    "product_id": "P1019",
+    "requested_quantity": 8,
+    "actual_inventory": 17,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 37,
+      "reserved": 10,
+      "shipped": 10
+    }
+  },
+  {
+    "order_id": 1084,
+    "product_id": "P1084",
+    "requested_quantity": 10,
+    "actual_inventory": 10,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 23,
+      "reserved": 3,
+      "shipped": 10
+    }
+  },
+  {
+    "order_id": 1070,
+    "product_id": "P1070",
+    "requested_quantity": 3,
+    "actual_inventory": 0,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 6,
+      "reserved": 6,
+      "shipped": 0
+    }
+  },
+  {
+    "order_id": 1021,
+    "product_id": "P1021",
+    "requested_quantity": 19,
+    "actual_inventory": 27,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 36,
+      "reserved": 2,
+      "shipped": 7
+    }
+  },
+  {
+    "order_id": 1027,
+    "product_id": "P1027",
+    "requested_quantity": 16,
+    "actual_inventory": 21,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 27,
+      "reserved": 4,
+      "shipped": 2
+    }
+  },
+  {
+    "order_id": 1063,
+    "product_id": "P1063",
+    "requested_quantity": 5,
+    "actual_inventory": 1,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 7,
+      "reserved": 3,
+      "shipped": 3
+    }
+  },
+  {
+    "order_id": 1119,
+    "product_id": "P1119",
+    "requested_quantity": 5,
+    "actual_inventory": 5,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 11,
+      "reserved": 6,
+      "shipped": 0
+    }
+  },
+  {
+    "order_id": 1090,
+    "product_id": "P1090",
+    "requested_quantity": 19,
+    "actual_inventory": 19,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 30,
+      "reserved": 3,
+      "shipped": 8
+    }
+  },
+  {
+    "order_id": 1020,
+    "product_id": "P1020",
+    "requested_quantity": 4,
+    "actual_inventory": 24,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 36,
+      "reserved": 10,
+      "shipped": 2
+    }
+  },
+  {
+    "order_id": 1058,
+    "product_id": "P1058",
+    "requested_quantity": 17,
+    "actual_inventory": 7,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 20,
+      "reserved": 7,
+      "shipped": 6
+    }
+  },
+  {
+    "order_id": 1068,
+    "product_id": "P1068",
+    "requested_quantity": 4,
+    "actual_inventory": 1,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 9,
+      "reserved": 2,
+      "shipped": 6
+    }
+  },
+  {
+    "order_id": 1008,
+    "product_id": "P1008",
+    "requested_quantity": 10,
+    "actual_inventory": 11,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 19,
+      "reserved": 2,
+      "shipped": 6
+    }
+  },
+  {
+    "order_id": 1055,
+    "product_id": "P1055",
+    "requested_quantity": 12,
+    "actual_inventory": 1,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 12,
+      "reserved": 8,
+      "shipped": 3
+    }
+  },
+  {
+    "order_id": 1065,
+    "product_id": "P1065",
+    "requested_quantity": 7,
+    "actual_inventory": 2,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 12,
+      "reserved": 7,
+      "shipped": 3
+    }
+  },
+  {
+    "order_id": 1100,
+    "product_id": "P1100",
+    "requested_quantity": 8,
+    "actual_inventory": 8,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 16,
+      "reserved": 5,
+      "shipped": 3
+    }
+  },
+  {
+    "order_id": 1095,
+    "product_id": "P1095",
+    "requested_quantity": 18,
+    "actual_inventory": 18,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 28,
+      "reserved": 0,
+      "shipped": 10
+    }
+  },
+  {
+    "order_id": 1104,
+    "product_id": "P1104",
+    "requested_quantity": 2,
+    "actual_inventory": 2,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 9,
+      "reserved": 5,
+      "shipped": 2
+    }
+  },
+  {
+    "order_id": 1073,
+    "product_id": "P1073",
+    "requested_quantity": 17,
+    "actual_inventory": 4,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 11,
+      "reserved": 3,
+      "shipped": 4
+    }
+  },
+  {
+    "order_id": 1047,
+    "product_id": "P1047",
+    "requested_quantity": 19,
+    "actual_inventory": 5,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 17,
+      "reserved": 4,
+      "shipped": 8
+    }
+  },
+  {
+    "order_id": 1026,
+    "product_id": "P1026",
+    "requested_quantity": 8,
+    "actual_inventory": 24,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 40,
+      "reserved": 6,
+      "shipped": 10
+    }
+  },
+  {
+    "order_id": 1096,
+    "product_id": "P1096",
+    "requested_quantity": 19,
+    "actual_inventory": 19,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 33,
+      "reserved": 4,
+      "shipped": 10
+    }
+  },
+  {
+    "order_id": 1067,
+    "product_id": "P1067",
+    "requested_quantity": 3,
+    "actual_inventory": 2,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 10,
+      "reserved": 8,
+      "shipped": 0
+    }
+  },
+  {
+    "order_id": 1001,
+    "product_id": "P1001",
+    "requested_quantity": 5,
+    "actual_inventory": 6,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 13,
+      "reserved": 4,
+      "shipped": 3
+    }
+  },
+  {
+    "order_id": 1082,
+    "product_id": "P1082",
+    "requested_quantity": 15,
+    "actual_inventory": 15,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 34,
+      "reserved": 10,
+      "shipped": 9
+    }
+  },
+  {
+    "order_id": 1006,
+    "product_id": "P1006",
+    "requested_quantity": 19,
+    "actual_inventory": 26,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 44,
+      "reserved": 10,
+      "shipped": 8
+    }
+  },
+  {
+    "order_id": 1033,
+    "product_id": "P1033",
+    "requested_quantity": 4,
+    "actual_inventory": 17,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 32,
+      "reserved": 6,
+      "shipped": 9
+    }
+  },
+  {
+    "order_id": 1108,
+    "product_id": "P1108",
+    "requested_quantity": 6,
+    "actual_inventory": 6,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 14,
+      "reserved": 8,
+      "shipped": 0
+    }
+  },
+  {
+    "order_id": 1074,
+    "product_id": "P1074",
+    "requested_quantity": 8,
+    "actual_inventory": 0,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 17,
+      "reserved": 9,
+      "shipped": 8
+    }
+  },
+  {
+    "order_id": 1050,
+    "product_id": "P1050",
+    "requested_quantity": 13,
+    "actual_inventory": 7,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 22,
+      "reserved": 8,
+      "shipped": 7
+    }
+  },
+  {
+    "order_id": 1093,
+    "product_id": "P1093",
+    "requested_quantity": 11,
+    "actual_inventory": 11,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 20,
+      "reserved": 2,
+      "shipped": 7
+    }
+  },
+  {
+    "order_id": 1103,
+    "product_id": "P1103",
+    "requested_quantity": 15,
+    "actual_inventory": 15,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 19,
+      "reserved": 4,
+      "shipped": 0
+    }
+  },
+  {
+    "order_id": 1078,
+    "product_id": "P1078",
+    "requested_quantity": 4,
+    "actual_inventory": 1,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 11,
+      "reserved": 1,
+      "shipped": 9
+    }
+  },
+  {
+    "order_id": 1109,
+    "product_id": "P1109",
+    "requested_quantity": 13,
+    "actual_inventory": 13,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 30,
+      "reserved": 9,
+      "shipped": 8
+    }
+  },
+  {
+    "order_id": 1041,
+    "product_id": "P1041",
+    "requested_quantity": 19,
+    "actual_inventory": 16,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 25,
+      "reserved": 0,
+      "shipped": 9
+    }
+  },
+  {
+    "order_id": 1101,
+    "product_id": "P1101",
+    "requested_quantity": 10,
+    "actual_inventory": 10,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 25,
+      "reserved": 8,
+      "shipped": 7
+    }
+  },
+  {
+    "order_id": 1056,
+    "product_id": "P1056",
+    "requested_quantity": 10,
+    "actual_inventory": 7,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 18,
+      "reserved": 3,
+      "shipped": 8
+    }
+  },
+  {
+    "order_id": 1077,
+    "product_id": "P1077",
+    "requested_quantity": 18,
+    "actual_inventory": 5,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 13,
+      "reserved": 0,
+      "shipped": 8
+    }
+  },
+  {
+    "order_id": 1014,
+    "product_id": "P1014",
+    "requested_quantity": 11,
+    "actual_inventory": 31,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 45,
+      "reserved": 5,
+      "shipped": 9
+    }
+  },
+  {
+    "order_id": 1005,
+    "product_id": "P1005",
+    "requested_quantity": 9,
+    "actual_inventory": 26,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 35,
+      "reserved": 9,
+      "shipped": 0
+    }
+  },
+  {
+    "order_id": 1092,
+    "product_id": "P1092",
+    "requested_quantity": 4,
+    "actual_inventory": 4,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 12,
+      "reserved": 3,
+      "shipped": 5
+    }
+  },
+  {
+    "order_id": 1075,
+    "product_id": "P1075",
+    "requested_quantity": 3,
+    "actual_inventory": 2,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 7,
+      "reserved": 5,
+      "shipped": 0
+    }
+  },
+  {
+    "order_id": 1023,
+    "product_id": "P1023",
+    "requested_quantity": 9,
+    "actual_inventory": 20,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 23,
+      "reserved": 0,
+      "shipped": 3
+    }
+  },
+  {
+    "order_id": 1034,
+    "product_id": "P1034",
+    "requested_quantity": 16,
+    "actual_inventory": 33,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 45,
+      "reserved": 4,
+      "shipped": 8
+    }
+  },
+  {
+    "order_id": 1015,
+    "product_id": "P1015",
+    "requested_quantity": 8,
+    "actual_inventory": 11,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 21,
+      "reserved": 0,
+      "shipped": 10
+    }
+  },
+  {
+    "order_id": 1110,
+    "product_id": "P1110",
+    "requested_quantity": 6,
+    "actual_inventory": 6,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 14,
+      "reserved": 6,
+      "shipped": 2
+    }
+  },
+  {
+    "order_id": 1115,
+    "product_id": "P1115",
+    "requested_quantity": 6,
+    "actual_inventory": 6,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 11,
+      "reserved": 3,
+      "shipped": 2
+    }
+  },
+  {
+    "order_id": 1069,
+    "product_id": "P1069",
+    "requested_quantity": 17,
+    "actual_inventory": 15,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 24,
+      "reserved": 3,
+      "shipped": 6
+    }
+  },
+  {
+    "order_id": 1087,
+    "product_id": "P1087",
+    "requested_quantity": 11,
+    "actual_inventory": 11,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 23,
+      "reserved": 7,
+      "shipped": 5
+    }
+  },
+  {
+    "order_id": 1107,
+    "product_id": "P1107",
+    "requested_quantity": 2,
+    "actual_inventory": 2,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 4,
+      "reserved": 1,
+      "shipped": 1
+    }
+  },
+  {
+    "order_id": 1066,
+    "product_id": "P1066",
+    "requested_quantity": 4,
+    "actual_inventory": 3,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 12,
+      "reserved": 8,
+      "shipped": 1
+    }
+  },
+  {
+    "order_id": 1083,
+    "product_id": "P1083",
+    "requested_quantity": 20,
+    "actual_inventory": 20,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 33,
+      "reserved": 8,
+      "shipped": 5
+    }
+  },
+  {
+    "order_id": 1117,
+    "product_id": "P1117",
+    "requested_quantity": 7,
+    "actual_inventory": 7,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 18,
+      "reserved": 5,
+      "shipped": 6
+    }
+  },
+  {
+    "order_id": 1120,
+    "product_id": "P1120",
+    "requested_quantity": 17,
+    "actual_inventory": 17,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 23,
+      "reserved": 3,
+      "shipped": 3
+    }
+  },
+  {
+    "order_id": 1099,
+    "product_id": "P1099",
+    "requested_quantity": 6,
+    "actual_inventory": 6,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 14,
+      "reserved": 4,
+      "shipped": 4
+    }
+  },
+  {
+    "order_id": 1009,
+    "product_id": "P1009",
+    "requested_quantity": 12,
+    "actual_inventory": 21,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 26,
+      "reserved": 2,
+      "shipped": 3
+    }
+  },
+  {
+    "order_id": 1036,
+    "product_id": "P1036",
+    "requested_quantity": 10,
+    "actual_inventory": 21,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 26,
+      "reserved": 1,
+      "shipped": 4
+    }
+  },
+  {
+    "order_id": 1043,
+    "product_id": "P1043",
+    "requested_quantity": 13,
+    "actual_inventory": 12,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 19,
+      "reserved": 4,
+      "shipped": 3
+    }
+  },
+  {
+    "order_id": 1052,
+    "product_id": "P1052",
+    "requested_quantity": 12,
+    "actual_inventory": 0,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 17,
+      "reserved": 9,
+      "shipped": 8
+    }
+  },
+  {
+    "order_id": 1025,
+    "product_id": "P1025",
+    "requested_quantity": 4,
+    "actual_inventory": 11,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 25,
+      "reserved": 9,
+      "shipped": 5
+    }
+  },
+  {
+    "order_id": 1085,
+    "product_id": "P1085",
+    "requested_quantity": 12,
+    "actual_inventory": 12,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 19,
+      "reserved": 3,
+      "shipped": 4
+    }
+  },
+  {
+    "order_id": 1004,
+    "product_id": "P1004",
+    "requested_quantity": 3,
+    "actual_inventory": 4,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 8,
+      "reserved": 1,
+      "shipped": 3
+    }
+  },
+  {
+    "order_id": 1029,
+    "product_id": "P1029",
+    "requested_quantity": 20,
+    "actual_inventory": 34,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 49,
+      "reserved": 9,
+      "shipped": 6
+    }
+  },
+  {
+    "order_id": 1030,
+    "product_id": "P1030",
+    "requested_quantity": 13,
+    "actual_inventory": 21,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 31,
+      "reserved": 2,
+      "shipped": 8
+    }
+  },
+  {
+    "order_id": 1112,
+    "product_id": "P1112",
+    "requested_quantity": 3,
+    "actual_inventory": 3,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 11,
+      "reserved": 5,
+      "shipped": 3
+    }
+  },
+  {
+    "order_id": 1102,
+    "product_id": "P1102",
+    "requested_quantity": 10,
+    "actual_inventory": 10,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 11,
+      "reserved": 0,
+      "shipped": 1
+    }
+  },
+  {
+    "order_id": 1106,
+    "product_id": "P1106",
+    "requested_quantity": 19,
+    "actual_inventory": 19,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 33,
+      "reserved": 6,
+      "shipped": 8
+    }
+  },
+  {
+    "order_id": 1040,
+    "product_id": "P1040",
+    "requested_quantity": 8,
+    "actual_inventory": 13,
+    "category": "sufficient",
+    "can_ship": true,
+    "stock_records": {
+      "received": 20,
+      "reserved": 5,
+      "shipped": 2
+    }
+  },
+  {
+    "order_id": 1045,
+    "product_id": "P1045",
+    "requested_quantity": 4,
+    "actual_inventory": 3,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 12,
+      "reserved": 1,
+      "shipped": 8
+    }
+  },
+  {
+    "order_id": 1059,
+    "product_id": "P1059",
+    "requested_quantity": 8,
+    "actual_inventory": 1,
+    "category": "insufficient",
+    "can_ship": false,
+    "stock_records": {
+      "received": 12,
+      "reserved": 1,
+      "shipped": 10
+    }
+  },
+  {
+    "order_id": 1118,
+    "product_id": "P1118",
+    "requested_quantity": 9,
+    "actual_inventory": 9,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 15,
+      "reserved": 4,
+      "shipped": 2
+    }
+  },
+  {
+    "order_id": 1105,
+    "product_id": "P1105",
+    "requested_quantity": 10,
+    "actual_inventory": 10,
+    "category": "exact",
+    "can_ship": true,
+    "stock_records": {
+      "received": 19,
+      "reserved": 2,
+      "shipped": 7
+    }
+  }
+]
