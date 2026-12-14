@@ -22,5 +22,4 @@ Thumbs.db
 # Experiment temporary files
 *.log
 
-# Optional: large raw experiment results
-results/full_benchmark_*.csv
+
